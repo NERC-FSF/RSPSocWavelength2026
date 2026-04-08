@@ -1,0 +1,66 @@
+ENVI
+description = {
+  File Resize Result, x resize factor: 1.000000, y resize factor: 1.000000.
+  [Fri Mar 08 09:08:15 2019]}
+samples = 1311
+lines   = 809
+bands   = 8
+header offset = 0
+file type = ENVI Standard
+data type = 2
+interleave = bil
+sensor type = Unknown
+byte order = 0
+x start = 4835
+y start = 4704
+map info = {UTM, 1.000, 1.000, 397844.000, 3101144.000, 2.0000000000e+000, 2.0000000000e+000, 21, South, WGS-84, units=Meters}
+coordinate system string = {PROJCS["WGS_1984_UTM_Zone_21S",GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["False_Easting",500000.0],PARAMETER["False_Northing",10000000.0],PARAMETER["Central_Meridian",-57.0],PARAMETER["Scale_Factor",0.9996],PARAMETER["Latitude_Of_Origin",0.0],UNIT["Meter",1.0]]}
+wavelength units = Nanometers
+reflectance scale factor = 100.000000
+pseudo projection info = {Geographic Lat/Lon, WGS-84, units=Degrees}
+band names = {
+ Resize (FLAASH (CoastalBlue:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (Blue:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (Green:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (Yellow:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (Red:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (RedEdge:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (NIR1:180310_fildes_wv2.dat):180310_fildes_wv2_flaash), 
+ Resize (FLAASH (NIR2:180310_fildes_wv2.dat):180310_fildes_wv2_flaash)}
+wavelength = {
+ 427.299988, 477.899994, 546.200012, 607.799988, 658.799988, 723.700012,
+ 832.500000, 908.000000}
+fwhm = {
+  51.799999,  60.799999,  69.800003,  38.500000,  59.299999,  39.799999,
+ 117.800003,  92.500000}
+bbl = {
+ 1, 1, 1, 1, 1, 1, 1, 1}
+rpc info = {
+  5.10400000e+003,  5.05900000e+003, -6.22149000e+001, -5.89564000e+001,
+  2.63000000e+002,  5.10500000e+003,  5.06000000e+003,  9.44000000e-002,
+  2.00400000e-001,  5.01000000e+002, -1.48114700e-004, -3.08389800e-002,
+ -1.02968800e+000,  0.00000000e+000, -5.47625100e-005,  0.00000000e+000,
+  0.00000000e+000,  1.58003200e-003,  8.00999200e-005,  0.00000000e+000,
+  0.00000000e+000, -8.26308200e-008,  9.81036900e-008,  0.00000000e+000,
+  1.97932000e-006,  4.26025600e-007,  2.03773000e-007,  0.00000000e+000,
+  0.00000000e+000,  0.00000000e+000,  1.00000000e+000, -1.22290700e-005,
+ -7.17246200e-005,  0.00000000e+000,  8.46671700e-008,  0.00000000e+000,
+  0.00000000e+000,  1.43150400e-006, -4.09685500e-007, -1.97896600e-007,
+  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,
+  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,
+  0.00000000e+000,  0.00000000e+000, -3.18707300e-003,  1.02953700e+000,
+ -3.13892000e-002,  0.00000000e+000,  1.48796900e-003,  0.00000000e+000,
+  0.00000000e+000,  1.68013000e-003,  6.49788600e-005,  0.00000000e+000,
+  0.00000000e+000,  9.97525100e-007, -3.70555200e-006, -1.13829600e-006,
+  4.73719700e-006, -9.72379000e-008,  3.46997600e-008,  0.00000000e+000,
+  0.00000000e+000,  0.00000000e+000,  1.00000000e+000,  1.59814300e-003,
+ -1.62991300e-003,  0.00000000e+000, -2.15896600e-007,  0.00000000e+000,
+  0.00000000e+000,  2.06718400e-006,  2.83444500e-006, -1.10563700e-006,
+  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,
+ -1.05871000e-008,  0.00000000e+000,  0.00000000e+000,  0.00000000e+000,
+  0.00000000e+000,  0.00000000e+000,  4.70300000e+003,  4.83400000e+003,
+  1.00000000e+000}
+product type = Standard2A
+calibration scale factor = 0.10000000000000
+data units = W m^-2 sr^-1 µm^-1
+history = FLAASH 5.5 result (input file=S:\Dropbox (Cambridge University)\Spectral Library\Imagery\King George Island\Radmetric\180310_fildes_wv2.dat, template file=S:\Dropbox (Cambridge University)\Spectral Library\Imagery\King George Island\FLAASH Out\tile_template.txt

@@ -1,0 +1,17 @@
+# SNAP pin export table
+#
+# Product:	Ardley Island
+# Created on:	Mon Mar 31 14:50:07 BST 2025
+
+Name	X	Y	Lon	Lat	Color	Label	Desc
+pin_1	775.5	110.5	-58.934308388179815	-62.20999760337557	java.awt.Color[r=0,g=0,b=255]	Moss	
+pin_2	767.5	99.5	-58.934603176729865	-62.20979594829908	java.awt.Color[r=0,g=0,b=255]	Moss	
+pin_3	783.5	97.5	-58.93398604521153	-62.20976864066816	java.awt.Color[r=0,g=0,b=255]	Moss	
+pin_4	695.5	87.5	-58.937356133359906	-62.209542009310915	java.awt.Color[r=0,g=0,b=255]	Grass	
+pin_5	714.5	92.5	-58.93663177065807	-62.209641920597434	java.awt.Color[r=0,g=0,b=255]	Grass	
+pin_6	731.5	85.5	-58.9359704682175	-62.209525446718665	java.awt.Color[r=0,g=0,b=255]	Grass	
+pin_7	710.5	108.5	-58.93680387192383	-62.20992685128944	java.awt.Color[r=0,g=0,b=255]	Grass	
+pin_8	495.5	345.5	-58.94533937182344	-62.21406351568876	java.awt.Color[r=0,g=0,b=255]	Lichen	
+pin_9	507.5	347.5	-58.944880492130146	-62.2141058692479	java.awt.Color[r=0,g=0,b=255]	Lichen	
+pin_10	518.5	354.5	-58.94446581540404	-62.214237393690915	java.awt.Color[r=0,g=0,b=255]	Lichen	
+pin_11	533.5	357.5	-58.94389278770246	-62.21429930294084	java.awt.Color[r=0,g=0,b=255]	Lichen	
